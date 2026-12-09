@@ -1,129 +1,44 @@
-# 🚀 TechFlow - Modern Landing Page
+# TechFlow — Responsive Business Landing Page
 
-Hey there! 👋 Welcome to TechFlow's landing page repository. This is a sleek, modern, and fully responsive landing page built with pure HTML, CSS, and JavaScript - no frameworks needed!
+A static website for a fictional technology company, built with HTML, CSS and vanilla JavaScript. The project explores responsive layout, navigation and client-side interactions without a frontend framework.
 
-## 🎯 What's This About?
+## Engineering highlights
 
-TechFlow is a fictional tech company landing page that I created to showcase modern web development skills. It's designed to be clean, professional, and engaging - perfect for any tech startup or digital agency.
+- Mobile navigation and smooth scrolling.
+- Flexbox and Grid layouts, service cards and animated counters.
+- Client-side contact form interaction and simulated submission.
+- No framework dependencies or backend setup.
 
-## ✨ Features That'll Make You Go "Wow!"
+## Architecture
 
-- **🎨 Beautiful Design**: Modern gradient backgrounds with glass morphism effects
-- **📱 Fully Responsive**: Looks amazing on desktop, tablet, and mobile
-- **🎭 Smooth Animations**: Floating cards, hover effects, and smooth scrolling
-- **📧 Working Contact Form**: Functional form with validation and success messages
-- **📊 Animated Stats**: Counter animations when you scroll to the About section
-- **🖼️ High-Quality Images**: Professional photos from Unsplash
-- **🍔 Mobile Menu**: Clean hamburger menu for mobile devices
-- **⚡ Fast Loading**: Optimized images and minimal code
+```mermaid
+flowchart LR
+  A[index.html] --> B[style.css: layout and visuals]
+  A --> C[script.js: navigation and interactions]
+  C --> D[Contact form demo]
+```
 
-## 🛠️ Tech Stack
-
-- **HTML5** - Semantic markup
-- **CSS3** - Modern styling with Flexbox & Grid
-- **Vanilla JavaScript** - No dependencies, just pure JS magic!
-
-## 🚀 Quick Start
-
-1. **Clone or Download** this repository
-2. **Open** `index.html` in your favorite browser
-3. **Enjoy** the smooth experience!
+## Run locally
 
 ```bash
-# If you're using Git
-git clone [your-repo-url]
-cd landing-page
-
-# Then just open index.html in your browser
+git clone https://github.com/rohitraj-tech/Landing-page.git
+cd Landing-page
 ```
 
-## 📁 Project Structure
+Open `index.html` in a modern browser.
 
-```
-Landing Page/
-├── index.html          # Main HTML file
-├── style.css           # All the beautiful styles
-├── script.js           # Interactive JavaScript
-└── README.md           # You're reading this! 😊
-```
+## Project structure
 
-## 🎨 Sections Breakdown
+| File | Responsibility |
+|---|---|
+| index.html | Content and page structure |
+| style.css | Layout, responsive rules and visual design |
+| script.js | Navigation, animations and form interaction |
 
-### 🏠 Hero Section
-- Eye-catching headline with gradient text
-- Call-to-action buttons that actually work
-- Beautiful background with floating animated cards
+## Scope and validation
 
-### 🛠️ Services Section
-- Three main services with stunning images
-- Hover effects that feel smooth as butter
-- Clean card-based layout
+The company, contact information and counters are illustrative. The contact form does not send messages to a server. Performance and accessibility have not been independently measured. See [quality and release checklist](docs/QUALITY.md).
 
-### 👥 About Section
-- Company story and mission
-- Animated statistics (watch them count up!)
-- Professional team photo
+## Credits
 
-### 📞 Contact Section
-- Working contact form with validation
-- Contact information with beautiful icons
-- Subtle background pattern
-
-## 🎯 Key Highlights
-
-- **No Framework Dependencies** - Pure vanilla code
-- **Mobile-First Design** - Responsive from the ground up
-- **Accessibility Friendly** - Proper semantic HTML and ARIA labels
-- **SEO Optimized** - Clean structure and meta tags
-- **Performance Focused** - Optimized images and efficient code
-
-## 🎨 Color Palette
-
-- **Primary Gradient**: `#667eea` to `#764ba2`
-- **Accent Gradient**: `#ffd89b` to `#19547b`
-- **Background**: `#f8f9fa`
-- **Text**: `#333333`
-
-## 🤝 Contributing
-
-Found a bug? Have a cool idea? Feel free to:
-1. Fork the repository
-2. Create your feature branch
-3. Make your changes
-4. Submit a pull request
-
-## 📝 License
-
-This project is created by **Rohit** and is free to use for personal and educational purposes. Feel free to customize it for your own projects!
-
-## 🙏 Credits
-
-- **Images**: [Unsplash](https://unsplash.com) - Thanks to all the amazing photographers!
-- **Icons**: Emoji icons for that friendly touch
-- **Inspiration**: Modern web design trends and best practices
-
-## 📞 Get In Touch
-
-If you have any questions or just want to say hi:
-- **Email**: info@techflow.com
-- **Phone**: +91 98765 43210
-- **Location**: Mumbai, Maharashtra, India
-
----
-
-**Made with ❤️ by Rohit**
-
-*P.S. - If you like this project, don't forget to give it a star! ⭐*
-
-## 🚀 Future Enhancements
-
-Some cool features I'm thinking about adding:
-- [ ] Dark mode toggle
-- [ ] Blog section
-- [ ] Client testimonials carousel
-- [ ] Live chat integration
-- [ ] Multi-language support
-
----
-
-*Happy coding! 🎉*
+Images from [Unsplash](https://unsplash.com). Project maintained by Rohit Raj.
