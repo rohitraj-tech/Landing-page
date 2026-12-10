@@ -42,3 +42,9 @@ The company, contact information and counters are illustrative. The contact form
 ## Credits
 
 Images from [Unsplash](https://unsplash.com). Project maintained by Rohit Raj.
+
+## Browser previews
+
+Desktop (1440 × 900) and mobile (390 × 844) screenshots were captured with Chromium in [this passing GitHub Actions run](https://github.com/rohitraj-tech/Landing-page/actions/runs/48474670585). Download the `browser-previews` artifact from the run while it is retained (30 days). These are actual browser captures, not mockups. Screenshot generation is not a complete UI or accessibility test.
+
+For newer captures, see [Browser preview workflow](https://github.com/rohitraj-tech/Landing-page/actions/workflows/browser-preview.yml).
